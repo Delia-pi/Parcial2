@@ -1,8 +1,8 @@
 -- =========================================
 -- CREAR BASE DE DATOS
 -- =========================================
-CREATE DATABASE sistema_citas;
-USE sistema_citas;
+CREATE DATABASE consultas_medicas;
+USE consultas_medicas;
 
 -- =========================================
 -- TABLA ROLES
